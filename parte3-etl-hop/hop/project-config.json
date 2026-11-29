@@ -46,7 +46,7 @@
       "value" : "dw_universidade"
     }, {
       "name" : "CSV_DIR",
-      "value" : "C:\\Users\\admin\\Downloads\\etl-csv"
+      "value" : "${PROJECT_HOME}/../dados-csv"
     }, {
       "name" : "MONGO_USERNAME",
       "value" : "mongo"
