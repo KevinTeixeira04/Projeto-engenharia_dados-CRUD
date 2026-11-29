@@ -1,0 +1,13 @@
+{
+  "trimEdgeSeparators": true,
+  "prefix": "",
+  "extraDelimiters": "",
+  "wordSeparator": "underscore",
+  "suffix": "",
+  "type": "hop-variable",
+  "capitalizeFirstWord": false,
+  "removeSpecialCharacters": true,
+  "caseStyle": "lower",
+  "name": "Hop variable names",
+  "collapseRepeatedSeparators": true
+}

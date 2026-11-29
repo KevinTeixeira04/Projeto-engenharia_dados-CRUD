@@ -1,0 +1,13 @@
+{
+  "trimEdgeSeparators": true,
+  "prefix": "",
+  "extraDelimiters": "",
+  "wordSeparator": "underscore",
+  "suffix": "",
+  "type": "database-column",
+  "capitalizeFirstWord": false,
+  "removeSpecialCharacters": true,
+  "caseStyle": "lower",
+  "name": "Database columns",
+  "collapseRepeatedSeparators": true
+}

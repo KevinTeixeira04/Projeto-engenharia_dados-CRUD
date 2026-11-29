@@ -1,0 +1,20 @@
+{
+  "authenticationDatabaseName": "${MONGO_AUTH_DB}",
+  "journaled": true,
+  "dbName": "${MONGO_DATABASE}",
+  "authenticationUser": "${MONGO_USERNAME}",
+  "connectTimeoutMs": "",
+  "writeConcern": "",
+  "authenticationPassword": "${MONGO_PASSWORD}",
+  "connectionType": "STANDARD",
+  "usingAllReplicaSetMembers": false,
+  "usingSslSocketFactory": false,
+  "replicationTimeoutMs": "",
+  "hostname": "${MONGO_HOSTNAME}",
+  "virtualPath": "",
+  "port": "${MONGO_PORT}",
+  "name": "MONGO",
+  "readPreference": "PRIMARY",
+  "socketTimeoutMs": "",
+  "authenticationMechanism": "SCRAM_SHA_256"
+}
